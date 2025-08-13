@@ -65,7 +65,7 @@ print("1..5 累加 =", total)
 
 # 遍历 dict 的键、值、 键值对
 print("dict keys:", list(scores.keys()))
-print("dict values", list(scores.values()))
+print("dict values" list(scores.values()))
 for key, value in scores.items():
     print(f"{key} -> {value}")
 
